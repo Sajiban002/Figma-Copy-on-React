@@ -1,34 +1,32 @@
-# React App: Figma Mockup Clone (Home, About Us, Contact)
+# Figma to React: Blog Template
 
-Этот проект - React сайт, созданный на основе макета Figma, состоящего из трех основных страниц: Home, About Us и Contact.
+A multi-page React website built from a Figma design ([Client-First Template 12 - Blog](https://www.figma.com/design/a8wx6iSjafCqs6KXMy8ErH/Client-First-Template-12---Blog-(Community))).
 
-[Ссылка на Figma](https://www.figma.com/design/a8wx6iSjafCqs6KXMy8ErH/Client-First-Template-12---Blog-(Community))
+## Pages
 
-## Установка
+- **Home**: hero, categories, featured posts, authors, team, partner logos, rating section
+- **About Us**: company info, team, authors, blog section
+- **Contact**: contact form (submitted data is logged to the console)
 
-1.  **Установите зависимости:**
+## Tech stack
 
-    ```bash
-    npx create-react-app figma
-    ```
-2.  Установите `router-dom` для навигации:
+- React (Create React App)
+- React Router
+- CSS
 
-    ```bash
-    npm install react-router-dom
-    ```
+## Getting started
 
-3.  (Рекомендуется) Установите `web-vitals` для мониторинга производительности:
+```bash
+npm install
+npm start
+```
 
-    ```bash
-    npm install web-vitals
-    ```
+Open http://localhost:3000.
 
-4.  **Запустите приложение:**
+## Project structure
 
-    ```bash
-    npm start
-    ```
- 
-Теперь при отправке формы данные выводятся в консоль.  
-
-Файл: /scr/pages/Contact/Forms.js
+```
+src/
+  components/   Header, Footer
+  pages/        Home, AboutUs, Contact and their sections
+```
